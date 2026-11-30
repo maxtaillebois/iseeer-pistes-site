@@ -268,3 +268,14 @@
 .adh-cal-mini .adh-cal__case{padding:4px;gap:4px}
 .adh-cal-mini .adh-cal__fleches{display:none}
 .adh-cal-mini .adh-cal th{padding:6px 2px;font-size:11px}
+
+/* Fiche membre de l'annuaire */
+.adh-fiche-tete{display:flex;align-items:center;gap:var(--espace-3)}
+.adh-avatar--grand{flex:0 0 112px;height:112px;font-size:38px;font-family:var(--font-display);font-weight:400;background:var(--action);color:var(--sur-action)}
+.adh-sujets{display:flex;flex-wrap:wrap;gap:var(--espace-1);margin:0;padding:0;list-style:none}
+.adh-sujets li{padding:8px 14px;border-radius:999px;background:var(--fond-teinte);font-size:15px;line-height:20px;font-weight:600}
+@media (max-width:600px){.adh-avatar--grand{flex-basis:80px;height:80px;font-size:26px}}
+
+/* Après l'envoi d'un formulaire factice, la confirmation remplace le formulaire */
+.adh-carte:has(.adh-merci:target) form{display:none}
+.adh-merci p{flex:0 0 auto}
