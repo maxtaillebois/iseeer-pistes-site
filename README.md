@@ -1,7 +1,5 @@
-# Site Iseeer, trois pistes graphiques
+# Site Iseeer
 
-Maquettes navigables du futur site de l'Iseeer, en trois pistes graphiques, pour choisir la direction à retenir.
+Maquette navigable du futur site de l'Iseeer, dans la piste graphique retenue (piste B, « l'encre »). Ouvrir `index.html` : c'est l'accueil du site.
 
-Ouvrir `index.html` : la page d'entrée présente les trois pistes. Dans chaque piste, la barre grise du haut permet de revenir aux trois pistes ou de passer à la même page dans la piste précédente ou suivante.
-
-Maquettes de travail de novembre 2026 : photos provisoires, formulaires factices. Les pages ne sont pas indexées par les moteurs de recherche.
+Maquette de travail de novembre 2026 : photos provisoires, formulaires factices, données d'adhérents inventées. Les pages ne sont pas indexées par les moteurs de recherche.

@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<title>Iseeer</title>
+<script>
+/* Anciennes adresses à trois pistes : /piste-A|B|C/page.html renvoie vers /page.html. Toute autre adresse inconnue renvoie à l'accueil. */
+(function () {
+  var base = "/iseeer-pistes-site/";
+  var m = location.pathname.match(/\/piste-[ABC]\/([^\/]*)$/);
+  location.replace(base + (m && m[1] ? m[1] : "") + location.search + location.hash);
+})();
+</script>
+</head>
+<body><p><a href="/iseeer-pistes-site/">Aller à l'accueil du site Iseeer</a></p></body>
+</html>

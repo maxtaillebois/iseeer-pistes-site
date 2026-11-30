@@ -2,82 +2,230 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Site Iseeer, trois pistes</title>
-<meta name="robots" content="noindex, nofollow">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Instrument+Sans:wght@400;600;700&amp;display=swap">
+<title>Iseeer, l’institut de la rénovation du bâti</title>
+<link rel="stylesheet" href="css/composants.css">
+<link rel="stylesheet" href="css/iseeer-site.css">
+<link rel="stylesheet" href="css/piste.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Instrument+Sans:ital,wght@0,400..700;1,400..700&amp;display=swap">
 <style>
-:root{--creme:#f5f1e9;--encre:#171e19;--vert:#2b5445;--vert-sombre:#234d40;--tendre:#98b571;--filet:#d4d1ca;--doux:#5a5d57}
-*{box-sizing:border-box}
-body{margin:0;background:var(--creme);color:var(--encre);font-family:"Instrument Sans","Helvetica Neue",Arial,sans-serif}
-main{max-width:1200px;margin:0 auto;padding:56px 24px 88px}
-.logo{height:44px;width:auto;display:block;margin-bottom:56px}
-h1{font-family:Anton,"Arial Narrow",sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(36px,5vw,64px);line-height:1.05;margin:0 0 16px}
-.chapo{font-size:19px;line-height:1.5;max-width:680px;margin:0 0 16px;color:var(--doux)}
-.chapo:last-of-type{margin-bottom:56px}
-.pistes{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px}
-.piste{display:flex;flex-direction:column;background:#fff;border:1px solid var(--filet);color:inherit;text-decoration:none;transition:border-color .15s}
-.piste:hover,.piste:focus-visible{border-color:var(--vert);outline:none}
-.piste img{display:block;width:100%;aspect-ratio:16/9.5;object-fit:cover;object-position:top;border-bottom:1px solid var(--filet)}
-.piste div{padding:24px 24px 28px;display:flex;flex-direction:column;gap:8px}
-.piste .lettre{font-size:13.5px;text-transform:uppercase;letter-spacing:.04em;color:var(--vert);font-weight:600}
-.piste h2{margin:0;font-size:22px;line-height:1.3}
-.piste p{margin:0;font-size:16px;line-height:1.5;color:var(--doux)}
-.piste .ouvrir{margin-top:12px;font-weight:600;color:var(--vert);text-decoration:underline;text-decoration-color:var(--tendre);text-decoration-thickness:2px;text-underline-offset:5px}
-.parcours{margin-top:72px;padding-top:28px;border-top:2px solid var(--encre)}
-.parcours h2{font-family:Anton,"Arial Narrow",sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(28px,3.4vw,42px);line-height:1.05;margin:0 0 12px}
-.parcours ol{margin:28px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px;counter-reset:etape}
-.parcours li{counter-increment:etape;background:#fff;border:1px solid var(--filet);padding:20px 20px 22px;display:flex;flex-direction:column;gap:8px}
-.parcours li::before{content:counter(etape,decimal-leading-zero);font-family:Anton,"Arial Narrow",sans-serif;font-size:28px;line-height:1;color:var(--vert)}
-.parcours h3{margin:0;font-size:18px;line-height:1.3}
-.parcours p{margin:0;font-size:15px;line-height:1.5;color:var(--doux)}
-.parcours .liens{display:flex;gap:14px;margin-top:auto;padding-top:8px}
-.parcours .liens a{font-weight:600;color:var(--vert);text-decoration:underline;text-decoration-color:var(--tendre);text-decoration-thickness:2px;text-underline-offset:4px}
-footer{margin-top:56px;padding-top:16px;border-top:1px solid var(--filet);font-size:14px;color:var(--doux)}
+body{margin:0;background:#171e19}
+a{color:#2b5445}a:hover{color:#171e19}
 </style>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="css/maquette.css">
+<meta name="robots" content="noindex, nofollow">
 </head>
 <body>
-<main>
-  <img class="logo" src="piste-A/img/logo-iseeer-vert.svg" alt="Iseeer">
-  <h1>Le site, en trois pistes</h1>
-  <p class="chapo">Voici trois pistes en 7 pages, et depuis le 17 novembre le parcours d’adhésion. Le contenu (texte, images, etc.) est provisoire, il s’appuie sur les éléments que j’ai collectés (présentation, articles de presse et autres). Il faudra tout relire attentivement.</p>
-  <p class="chapo">La barre grise tout en haut permet de revenir ici, ou de passer à la même page dans la piste précédente ou suivante, pour comparer.</p>
-  <div class="pistes">
-    <a class="piste" href="piste-A/index.html">
-      <img src="apercus/piste-A.jpg" alt="">
-      <div>
-        <span class="lettre">Piste A</span>
-        <h2>Le communiqué</h2>
-        <p>Une ouverture de marque sur fond vert, une image qui se fond dans le bandeau, des pages posées sur une feuille crème.</p>
-        <span class="ouvrir">Ouvrir la piste A</span>
+<div class="ise-page" data-theme="clair" style="min-width: 0">
+
+<header data-entete class="ise-entete" data-theme="sombre" style="flex-wrap: wrap; row-gap: var(--espace-2)">
+  <a href="index.html" aria-label="Iseeer, accueil" style="display: block; flex-shrink: 0">
+    <img class="ise-entete__logo" src="img/logo-iseeer-creme.svg" alt="Iseeer">
+  </a>
+  <nav aria-label="Menu principal">
+    <ul class="ise-entete__menu" style="flex-wrap: wrap; row-gap: var(--espace-1)">
+      <li><a class="bouton" href="campus.html">Le Campus</a></li>
+      <li><a class="bouton" href="agora.html">L’Agora</a></li>
+      <li><a class="bouton" href="tribune.html">La Tribune</a></li>
+      <li><a class="bouton" href="gouvernance.html">Gouvernance</a></li>
+      <li><a class="bouton" href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="ise-entete__outils">
+    <!-- outils --><a class="ise-lien bouton" href="connexion.html" style="display: inline-flex; align-items: center; gap: 8px; white-space: nowrap"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="1.5"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg>Espace adhérents</a><a class="ise-btn ise-btn--signal ise-btn--petit" href="adherer.html">Rejoindre l’Agora</a><!-- /outils -->
+  </div>
+</header>
+
+<section data-theme="sombre" aria-labelledby="v2b-titre-accueil" style="background: var(--fond); color: var(--texte); display: flex; flex-wrap: wrap">
+  <div style="flex: 5 1 480px; max-width: 660px; min-height: 320px; position: relative">
+    <video class="video-entete" src="img/entete-reiwa.mp4" poster="img/entete-reiwa-debut.jpg" autoplay muted loop playsinline preload="auto" role="img" aria-label="L’immeuble Reiwa, siège de Nexity à Saint-Ouen-sur-Seine, et ses terrasses en bois plantées" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; object-position: 100% center"></video>
+  </div>
+  <div style="flex: 7 1 640px; min-width: 0; box-sizing: border-box; padding: var(--espace-4); display: flex; flex-direction: column; justify-content: center; gap: var(--espace-3)">
+    <p class="surtitre capitales" style="margin: 0; color: var(--texte-marque); max-width: var(--mesure-texte)">Institut des Sciences de l’Efficacité Énergétique, de l’Environnement et de la Rénovation</p>
+    <h1 id="v2b-titre-accueil" class="titre-couverture" style="margin: 0; font-size: clamp(40px, 4.45vw, 64px); line-height: 1.1">La rénovation du bâti ne peut pas être l’affaire d’un seul métier.</h1>
+    <div style="display: flex; flex-direction: column; gap: var(--espace-3)">
+      <p class="sous-titre" style="margin: 0; max-width: var(--mesure-texte); font-size: 19px; line-height: 28px">Aménageurs, bailleurs, promoteurs, architectes, gestionnaires, industriels, financeurs&nbsp;: ils travaillent sur les mêmes bâtiments et se parlent trop peu. L’Iseeer les réunit dans une association sans but lucratif, pour former les professionnels dont la rénovation a besoin, faire circuler les expériences et porter la voix de la filière dans le débat public.</p>
+      <div style="display: flex; flex-wrap: wrap; align-items: center; gap: var(--espace-2) var(--espace-3)">
+        <a class="ise-btn ise-btn--signal" href="campus.html">Rejoindre le Campus</a>
+        <a class="ise-btn ise-btn--inverse" href="adherer.html">Rejoindre l’Agora</a>
       </div>
-    </a>
-    <a class="piste" href="piste-B/index.html">
-      <img src="apercus/piste-B.jpg" alt="">
-      <div>
-        <span class="lettre">Piste B</span>
-        <h2>L’encre</h2>
-        <p>Un site sur fond encre, la photo à côté du titre, des en-têtes de page compacts.</p>
-        <span class="ouvrir">Ouvrir la piste B</span>
+    </div>
+  </div>
+</section>
+
+
+<section aria-labelledby="v2b-titre-pourquoi" style="display: flex; flex-wrap: wrap; align-items: stretch">
+  <div style="flex: 7 1 640px; min-width: 0; box-sizing: border-box; padding: var(--espace-6) var(--espace-4); display: flex; flex-direction: column; gap: var(--espace-5)">
+    <h2 id="v2b-titre-pourquoi" class="titre-page" style="margin: 0; font-size: clamp(44px, 5.56vw, 80px)">Pourquoi un institut</h2>
+    <div style="display: flex; flex-direction: column; gap: var(--espace-3); padding-top: var(--espace-3); border-top: 2px solid var(--texte)">
+      <p class="texte" style="margin: 0; max-width: var(--mesure-texte)">Le bâtiment consomme 43 % de l’énergie finale du pays et émet 15 % de ses gaz à effet de serre. D’ici 2030, la France vise 700 000 rénovations de logements par an. Les objectifs sont fixés, les aides existent, les règles aussi. Ce qui manque le plus souvent, ce sont des professionnels formés, et des métiers habitués à travailler ensemble&nbsp;: un audit engage le financement, le choix d’un isolant engage le confort d’été, une surélévation engage à la fois la copropriété, la commune et l’entreprise de travaux.</p>
+      <p class="accroche" style="margin: 0; max-width: var(--mesure-texte)">L’Iseeer est né de ce constat, partagé par ses fondateurs après un an et demi de travail. Il a été lancé le 22 septembre 2026 au Congrès Hlm de Bordeaux.</p>
+    </div>
+  </div>
+  <div style="flex: 5 1 420px; min-height: 480px; position: relative">
+    <img src="img/echafaudage-facade.jpg" alt="Façade d’immeuble ancien sous échafaudage pendant des travaux de rénovation" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover">
+  </div>
+</section>
+
+<section data-theme="sombre" aria-labelledby="v2b-titre-piliers" style="background: var(--fond); color: var(--texte)">
+  <div style="max-width: 1440px; margin: 0 auto; padding: var(--espace-6) var(--espace-4); box-sizing: border-box; display: flex; flex-direction: column; gap: var(--espace-5)">
+    <div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: var(--espace-5) var(--espace-6)">
+      <h2 id="v2b-titre-piliers" class="titre-page" style="flex: 1 1 560px; margin: 0; font-size: clamp(44px, 5.56vw, 80px)">Le Campus, l’Agora, la Tribune</h2>
+      <figure class="ise-citation" style="flex: 1 1 480px">
+        <svg class="ise-rayons" viewBox="79 315 202 105.5" aria-hidden="true"><path d="M187.88,401.88c-.97,4.49-4.77,6.02-7.89,6.16-2.7.12-7.77-.91-8.58-4.65l-16.81-76.86c-1.03-4.73,2.74-8.48,6.74-9.3,17.37-3.55,45.61-3.19,42.91,9.27l-16.36,75.37Z"></path><path d="M276.2,382.67l-55.76,36.1c-3.63,2.35-7.48,2.28-10.82-.24-2.76-2.08-5.17-6.7-2.63-10.69l36.99-58.03c2.77-4.35,7.35-6.12,12.09-3.32,10.31,6.07,18.97,14.95,24.08,25.78,2.06,4.36.03,7.83-3.96,10.41Z"></path><path d="M136.66,418.67l-52.46-35.66c-3.79-2.57-6.71-5.95-4.24-11.06,7.71-15.94,28.81-31.73,33.88-23.57l36.96,59.41c2.26,3.63.24,8.07-2.05,10.17-3.15,2.87-7.78,3.65-12.08.72Z"></path></svg>
+        <blockquote class="accroche">«&nbsp;Le Campus doit créer les compétences, l’Agora faire circuler les expériences et la Tribune porter l’expertise de la filière dans le débat public.&nbsp;»</blockquote>
+        <figcaption><span class="nom">Yannick Borde</span><span class="ise-citation__fonction fonction">président de l’Iseeer</span></figcaption>
+      </figure>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; gap: var(--espace-4) var(--espace-3)">
+      <article style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: var(--espace-2); padding-top: var(--espace-3); border-top: 2px solid var(--texte)">
+        <svg class="ise-rayons" viewBox="79 315 202 105.5" aria-hidden="true"><path d="M187.88,401.88c-.97,4.49-4.77,6.02-7.89,6.16-2.7.12-7.77-.91-8.58-4.65l-16.81-76.86c-1.03-4.73,2.74-8.48,6.74-9.3,17.37-3.55,45.61-3.19,42.91,9.27l-16.36,75.37Z"></path><path d="M276.2,382.67l-55.76,36.1c-3.63,2.35-7.48,2.28-10.82-.24-2.76-2.08-5.17-6.7-2.63-10.69l36.99-58.03c2.77-4.35,7.35-6.12,12.09-3.32,10.31,6.07,18.97,14.95,24.08,25.78,2.06,4.36.03,7.83-3.96,10.41Z"></path><path d="M136.66,418.67l-52.46-35.66c-3.79-2.57-6.71-5.95-4.24-11.06,7.71-15.94,28.81-31.73,33.88-23.57l36.96,59.41c2.26,3.63.24,8.07-2.05,10.17-3.15,2.87-7.78,3.65-12.08.72Z"></path></svg>
+        <div style="display: flex; flex-direction: column; gap: var(--espace-1)">
+          <h3 class="titre-section" style="margin: 0">Le Campus</h3>
+          <p class="surtitre capitales" style="margin: 0; color: var(--texte-marque)">Se former</p>
+        </div>
+        <p class="texte" style="margin: 0">Des formations initiales et continues à la croisée de l’immobilier, de l’énergie et de l’environnement, pour les étudiants comme pour les professionnels en poste.</p>
+        <a class="ise-lien bouton" href="campus.html" style="align-self: flex-start; margin-top: auto">Découvrir le Campus</a>
+      </article>
+      <article style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: var(--espace-2); padding-top: var(--espace-3); border-top: 2px solid var(--texte)">
+        <svg class="ise-rayons" viewBox="79 315 202 105.5" aria-hidden="true"><path d="M187.88,401.88c-.97,4.49-4.77,6.02-7.89,6.16-2.7.12-7.77-.91-8.58-4.65l-16.81-76.86c-1.03-4.73,2.74-8.48,6.74-9.3,17.37-3.55,45.61-3.19,42.91,9.27l-16.36,75.37Z"></path><path d="M276.2,382.67l-55.76,36.1c-3.63,2.35-7.48,2.28-10.82-.24-2.76-2.08-5.17-6.7-2.63-10.69l36.99-58.03c2.77-4.35,7.35-6.12,12.09-3.32,10.31,6.07,18.97,14.95,24.08,25.78,2.06,4.36.03,7.83-3.96,10.41Z"></path><path d="M136.66,418.67l-52.46-35.66c-3.79-2.57-6.71-5.95-4.24-11.06,7.71-15.94,28.81-31.73,33.88-23.57l36.96,59.41c2.26,3.63.24,8.07-2.05,10.17-3.15,2.87-7.78,3.65-12.08.72Z"></path></svg>
+        <div style="display: flex; flex-direction: column; gap: var(--espace-1)">
+          <h3 class="titre-section" style="margin: 0">L’Agora</h3>
+          <p class="surtitre capitales" style="margin: 0; color: var(--texte-marque)">Se rencontrer</p>
+        </div>
+        <p class="texte" style="margin: 0">Séminaires, voyages d’étude, mentorat&nbsp;: le réseau des professionnels qui veulent travailler d’un métier à l’autre.</p>
+        <a class="ise-lien bouton" href="agora.html" style="align-self: flex-start; margin-top: auto">Rejoindre l’Agora</a>
+      </article>
+      <article style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: var(--espace-2); padding-top: var(--espace-3); border-top: 2px solid var(--texte)">
+        <svg class="ise-rayons" viewBox="79 315 202 105.5" aria-hidden="true"><path d="M187.88,401.88c-.97,4.49-4.77,6.02-7.89,6.16-2.7.12-7.77-.91-8.58-4.65l-16.81-76.86c-1.03-4.73,2.74-8.48,6.74-9.3,17.37-3.55,45.61-3.19,42.91,9.27l-16.36,75.37Z"></path><path d="M276.2,382.67l-55.76,36.1c-3.63,2.35-7.48,2.28-10.82-.24-2.76-2.08-5.17-6.7-2.63-10.69l36.99-58.03c2.77-4.35,7.35-6.12,12.09-3.32,10.31,6.07,18.97,14.95,24.08,25.78,2.06,4.36.03,7.83-3.96,10.41Z"></path><path d="M136.66,418.67l-52.46-35.66c-3.79-2.57-6.71-5.95-4.24-11.06,7.71-15.94,28.81-31.73,33.88-23.57l36.96,59.41c2.26,3.63.24,8.07-2.05,10.17-3.15,2.87-7.78,3.65-12.08.72Z"></path></svg>
+        <div style="display: flex; flex-direction: column; gap: var(--espace-1)">
+          <h3 class="titre-section" style="margin: 0">La Tribune</h3>
+          <p class="surtitre capitales" style="margin: 0; color: var(--texte-marque)">Prendre position</p>
+        </div>
+        <p class="texte" style="margin: 0">Les travaux et les propositions de la filière, versés au débat public sur la rénovation et la transition du bâti.</p>
+        <a class="ise-lien bouton" href="tribune.html" style="align-self: flex-start; margin-top: auto">Lire la Tribune</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="v2b-titre-fondateurs" style="padding: var(--espace-6) 0">
+  <div style="max-width: 1440px; margin: 0 auto; padding: 0 var(--espace-4); box-sizing: border-box; display: flex; flex-direction: column; gap: var(--espace-5)">
+    <div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: var(--espace-3) var(--espace-6)">
+      <h2 id="v2b-titre-fondateurs" class="titre-page" style="flex: 1 1 640px; margin: 0; font-size: clamp(44px, 5.56vw, 80px)">Six fondateurs, une quarantaine d’acteurs déjà engagés</h2>
+      <p class="texte" style="flex: 1 1 400px; max-width: 560px; margin: 0">L’Iseeer a été fondé par Procivis, Crédit Agricole Immobilier, 3F, Nexity, Polylogis et ACT Commodities. Le jour du lancement, une quarantaine d’autres entreprises et organismes avaient déjà rejoint le projet.</p>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: var(--espace-2)">
+      <p class="etiquette capitales" style="margin: 0; color: var(--texte-doux)">Logos des fondateurs</p>
+      <ul aria-label="Logos des fondateurs" style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: var(--espace-2)">
+        <li class="emplacement-logo" style="flex: 1 1 180px; min-width: 0; min-height: 120px"><span class="nom">Procivis</span><span class="fonction" style="color: var(--texte-doux)">Emplacement logo</span></li>
+        <li class="emplacement-logo" style="flex: 1 1 180px; min-width: 0; min-height: 120px"><span class="nom">Crédit Agricole Immobilier</span><span class="fonction" style="color: var(--texte-doux)">Emplacement logo</span></li>
+        <li class="emplacement-logo" style="flex: 1 1 180px; min-width: 0; min-height: 120px"><span class="nom">3F</span><span class="fonction" style="color: var(--texte-doux)">Emplacement logo</span></li>
+        <li class="emplacement-logo" style="flex: 1 1 180px; min-width: 0; min-height: 120px"><span class="nom">Nexity</span><span class="fonction" style="color: var(--texte-doux)">Emplacement logo</span></li>
+        <li class="emplacement-logo" style="flex: 1 1 180px; min-width: 0; min-height: 120px"><span class="nom">Polylogis</span><span class="fonction" style="color: var(--texte-doux)">Emplacement logo</span></li>
+        <li class="emplacement-logo" style="flex: 1 1 180px; min-width: 0; min-height: 120px"><span class="nom">ACT Commodities</span><span class="fonction" style="color: var(--texte-doux)">Emplacement logo</span></li>
+      </ul>
+    </div>
+    <a class="ise-btn ise-btn--action" href="gouvernance.html" style="align-self: flex-start">Voir la gouvernance</a>
+  </div>
+</section>
+
+<img src="img/balcons-plantes.jpg" alt="Façade d’immeuble aux balcons plantés" style="display: block; width: 100%; height: 440px; object-fit: cover">
+
+<section data-theme="sombre" aria-labelledby="v2b-titre-campus" style="background: var(--fond); color: var(--texte); display: flex; flex-wrap: wrap; align-items: stretch">
+  <div style="flex: 5 1 420px; min-width: 0; max-width: 990px; min-height: 480px; position: relative">
+    <img src="img/reiwa-siege-nexity.jpg" alt="L’immeuble Reiwa, siège de Nexity, à Saint-Ouen-sur-Seine" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover">
+  </div>
+  <div style="flex: 7 1 640px; min-width: 0; box-sizing: border-box; padding: var(--espace-6) var(--espace-4); display: flex; flex-direction: column; justify-content: center; gap: var(--espace-4)">
+    <h2 id="v2b-titre-campus" class="titre-page" style="margin: 0; font-size: clamp(44px, 5.56vw, 80px)">Un campus aux portes de Paris</h2>
+    <p class="texte" style="margin: 0; max-width: var(--mesure-texte)">Nexity accueille le premier campus de l’Iseeer dans son siège de Saint-Ouen-sur-Seine, l’immeuble Reiwa&nbsp;: environ 1&nbsp;000&nbsp;m² en Seine-Saint-Denis, un territoire jeune où une école de la ville durable a toute sa place. La première rentrée est prévue en janvier 2027.</p>
+    <a class="ise-btn ise-btn--signal" href="campus.html" style="align-self: flex-start">Le Campus</a>
+  </div>
+</section>
+
+<section aria-labelledby="v2b-titre-presse" style="padding: var(--espace-6) 0">
+  <div style="max-width: 1440px; margin: 0 auto; padding: 0 var(--espace-4); box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: flex-start; gap: var(--espace-5) var(--espace-6)">
+    <div style="flex: 1 1 320px; max-width: 400px; display: flex; flex-direction: column; gap: var(--espace-4)">
+      <h2 id="v2b-titre-presse" class="titre-page" style="margin: 0; font-size: clamp(44px, 5.56vw, 80px)">Ils en parlent</h2>
+      <img src="img/lancement-congres-hlm.jpg" alt="Le lancement de l’Iseeer au Congrès Hlm de Bordeaux, le 22 septembre 2026" style="display: block; width: 100%; max-width: 360px; aspect-ratio: 4 / 3; object-fit: cover">
+    </div>
+    <div style="flex: 999 1 560px; min-width: 0; display: flex; flex-wrap: wrap; column-gap: var(--espace-4); border-bottom: 2px solid var(--texte)">
+      <article class="ise-presse" style="flex: 1 1 360px; min-width: 0; border-top: 2px solid var(--texte)">
+        <p class="ise-presse__media etiquette">Le Moniteur</p>
+        <p class="ise-presse__date fonction"><time datetime="2026-10-02">2 octobre 2026</time></p>
+        <h3 class="ise-presse__titre intertitre">Rénovation&nbsp;: un institut pour monter en compétences.</h3>
+        <a class="ise-lien bouton" href="#" style="align-self: flex-start">Lire l’article</a>
+      </article>
+      <article class="ise-presse" style="flex: 1 1 360px; min-width: 0; border-top: 2px solid var(--texte)">
+        <p class="ise-presse__media etiquette">BFM Business, Les experts de l’immo</p>
+        <p class="ise-presse__date fonction"><time datetime="2026-10-01">1er octobre 2026</time></p>
+        <h3 class="ise-presse__titre intertitre">Anissa Bouhalassa, directrice générale déléguée au Campus, invitée du débat sur l’adaptation des logements à la chaleur.</h3>
+        <a class="ise-lien bouton" href="#" style="align-self: flex-start">Voir l’émission</a>
+      </article>
+      <article class="ise-presse" style="flex: 1 1 360px; min-width: 0">
+        <p class="ise-presse__media etiquette">Mon-immeuble.com</p>
+        <p class="ise-presse__date fonction"><time datetime="2026-09-28">28 septembre 2026</time></p>
+        <h3 class="ise-presse__titre intertitre">Rénovation énergétique&nbsp;: l’ISEEER forme et réunit tous les pros du bâtiment.</h3>
+        <a class="ise-lien bouton" href="#" style="align-self: flex-start">Lire l’article</a>
+      </article>
+      <article class="ise-presse" style="flex: 1 1 360px; min-width: 0">
+        <p class="ise-presse__media etiquette">MySweetImmo</p>
+        <p class="ise-presse__date fonction"><time datetime="2026-09-24">24 septembre 2026</time></p>
+        <h3 class="ise-presse__titre intertitre">Rénovation énergétique&nbsp;: un nouvel institut voit le jour.</h3>
+        <a class="ise-lien bouton" href="#" style="align-self: flex-start">Lire l’article</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section data-theme="sombre" aria-labelledby="v2b-titre-contact" style="background: var(--fond); color: var(--texte)">
+  <div style="max-width: 1440px; margin: 0 auto; padding: var(--espace-6) var(--espace-4); box-sizing: border-box; display: flex; flex-direction: column; gap: var(--espace-5)">
+    <h2 id="v2b-titre-contact" class="titre-page" style="margin: 0; min-width: 0; max-width: 100%; overflow-wrap: break-word; font-size: clamp(40px, 4.2vw, 60px)">Contact</h2>
+    <div style="display: flex; flex-wrap: wrap; gap: var(--espace-4) var(--espace-5)">
+      <div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: var(--espace-2); padding-top: var(--espace-3); border-top: 1px solid var(--accent)">
+        <h3 class="intertitre" style="margin: 0">Vous voulez adhérer à l’Agora&#8239;?</h3>
       </div>
-    </a>
-    <a class="piste" href="piste-C/index.html">
-      <img src="apercus/piste-C.jpg" alt="">
-      <div>
-        <span class="lettre">Piste C</span>
-        <h2>La revue en couleurs</h2>
-        <p>Des fonds clairs, des parties numérotées alignées à gauche, l’adhésion toujours à portée dans le menu.</p>
-        <span class="ouvrir">Ouvrir la piste C</span>
+      <div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: var(--espace-2); padding-top: var(--espace-3); border-top: 1px solid var(--accent)">
+        <h3 class="intertitre" style="margin: 0">Vous voulez vous former ou former vos équipes&#8239;?</h3>
       </div>
-    </a>
+      <div style="flex: 0 1 240px; min-width: 0; display: flex; align-items: flex-end">
+        <a class="ise-btn ise-btn--signal" href="contact.html">Nous écrire</a>
+      </div>
+    </div>
   </div>
 
-  <section class="parcours" aria-labelledby="titre-parcours">
-    <h2 id="titre-parcours">Adhésion, espace adhérent et agenda</h2>
-    <p class="chapo">Ajouté le 17 novembre : le parcours complet, de l’offre à l’espace réservé aux membres, et l’agenda des événements. Chaque étape existe dans les trois pistes. Un bandeau jaune, sous la barre grise, signale ce qui est fictif.</p>
-    <ol><li><h3>On clique sur « Adhérer »</h3><p>L’offre : 3 500 € par an, ce qu’elle comprend, visiteur ou adhérent, les quatre étapes.</p><span class="liens"><a href="piste-A/adherer.html">A</a><a href="piste-B/adherer.html">B</a><a href="piste-C/adherer.html">C</a></span></li><li><h3>Le bulletin et le paiement</h3><p>Organisme, collège, contact, puis carte ou virement sur facture.</p><span class="liens"><a href="piste-A/adhesion.html">A</a><a href="piste-B/adhesion.html">B</a><a href="piste-C/adhesion.html">C</a></span></li><li><h3>L’accueil de l’adhérent</h3><p>Juste après le paiement : les accès partent par mail, ce qui attend dans l’espace, le premier rendez-vous.</p><span class="liens"><a href="piste-A/bienvenue.html">A</a><a href="piste-B/bienvenue.html">B</a><a href="piste-C/bienvenue.html">C</a></span></li><li><h3>La connexion</h3><p>Identifiant (l’adresse mail) et mot de passe. À côté, l’appel à adhérer pour ceux qui ne le sont pas.</p><span class="liens"><a href="piste-A/connexion.html">A</a><a href="piste-B/connexion.html">B</a><a href="piste-C/connexion.html">C</a></span></li><li><h3>L’espace adhérent</h3><p>Le tableau de bord : annuaire, contenus réservés, agenda, l’adhésion et les collaborateurs.</p><span class="liens"><a href="piste-A/espace.html">A</a><a href="piste-B/espace.html">B</a><a href="piste-C/espace.html">C</a></span></li><li><h3>L’annuaire</h3><p>La recherche par nom, métier ou collège, et les fiches des membres.</p><span class="liens"><a href="piste-A/espace-annuaire.html">A</a><a href="piste-B/espace-annuaire.html">B</a><a href="piste-C/espace-annuaire.html">C</a></span></li><li><h3>La fiche d’un adhérent</h3><p>Ce qu’il fait, les sujets sur lesquels échanger, où le croiser, et le formulaire « Écrire » : le message part sur sa boîte mail, sans afficher son adresse.</p><span class="liens"><a href="piste-A/espace-membre.html">A</a><a href="piste-B/espace-membre.html">B</a><a href="piste-C/espace-membre.html">C</a></span></li><li><h3>Les contenus réservés</h3><p>Comptes rendus, vidéos, présentations, notes de la Tribune.</p><span class="liens"><a href="piste-A/espace-contenus.html">A</a><a href="piste-B/espace-contenus.html">B</a><a href="piste-C/espace-contenus.html">C</a></span></li><li><h3>L’agenda public</h3><p>Le calendrier du mois et la liste de la saison, ouverts à tous. Événements payants pour les visiteurs, certains réservés aux adhérents.</p><span class="liens"><a href="piste-A/agenda.html">A</a><a href="piste-B/agenda.html">B</a><a href="piste-C/agenda.html">C</a></span></li><li><h3>La fiche événement, côté visiteur</h3><p>Programme, places restantes, formulaire d’inscription avec paiement.</p><span class="liens"><a href="piste-A/evenement.html">A</a><a href="piste-B/evenement.html">B</a><a href="piste-C/evenement.html">C</a></span></li><li><h3>La même fiche, côté adhérent</h3><p>L’inscription est comprise : un clic, et c’est réservé.</p><span class="liens"><a href="piste-A/evenement-adherent.html">A</a><a href="piste-B/evenement-adherent.html">B</a><a href="piste-C/evenement-adherent.html">C</a></span></li></ol>
-  </section>
-  <footer>Maquettes de travail, novembre 2026. Photos d’illustration provisoires, formulaires factices : rien n’est envoyé.</footer>
-</main>
+  <footer style="border-top: 1px solid var(--filet)">
+    <div style="max-width: 1440px; margin: 0 auto; padding: var(--espace-5) var(--espace-4) var(--espace-4); box-sizing: border-box; display: flex; flex-direction: column; gap: var(--espace-5)">
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--espace-5)">
+        <div style="flex: 1 1 360px; max-width: 520px; display: flex; flex-direction: column; gap: var(--espace-3)">
+          <img src="img/logo-iseeer-creme.svg" alt="Iseeer" style="display: block; height: 48px; width: auto; align-self: flex-start">
+          <p class="fonction" style="margin: 0; color: var(--texte-doux)">Iseeer, Institut des Sciences de l’Efficacité Énergétique, de l’Environnement et de la Rénovation. Association loi 1901, RNA W751286571.</p>
+        </div>
+        <address style="flex: 1 1 360px; max-width: 520px; font-style: normal; display: flex; flex-direction: column; gap: var(--espace-1)">
+          <p class="texte" style="margin: 0">Campus&nbsp;: 67 rue Arago, 93400 Saint-Ouen-sur-Seine.</p>
+        </address>
+      </div>
+      <nav aria-label="Liens du pied de page" style="padding-top: var(--espace-3); border-top: 1px solid var(--filet)">
+        <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: var(--espace-1) var(--espace-3)">
+          <li><a class="fonction" href="#" style="font-style: normal">LinkedIn</a></li>
+          <li><a class="fonction" href="mentions-legales.html" style="font-style: normal">Mentions légales</a></li>
+          <li><a class="fonction" href="confidentialite.html" style="font-style: normal">Politique de confidentialité</a></li>
+          <li><a class="fonction" href="cookies.html" style="font-style: normal">Gestion des cookies</a></li>
+          <li><a class="fonction" href="accessibilite.html" style="font-style: normal">Accessibilité</a></li>
+          <li><a class="fonction" href="contact.html" style="font-style: normal">Contact</a></li>
+          <li><a class="fonction" href="soutiens.html" style="font-style: normal">Ils nous soutiennent</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</section>
+
+</div>
+<script>
+/* Vidéo d'en-tête : à l'arrêt sur l'image fixe si le visiteur a demandé moins d'animations */
+if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  document.querySelectorAll('video.video-entete').forEach(function (v) { v.removeAttribute('autoplay'); v.pause(); });
+}
+</script>
 </body>
 </html>
