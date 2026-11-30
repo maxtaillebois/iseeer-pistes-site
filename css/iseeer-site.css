@@ -114,6 +114,11 @@
   text-align: center;
 }
 
+/* Logos des fondateurs, sur fond blanc quel que soit le thème */
+.logo-fondateur { background: #fff; }
+.logo-fondateur a { display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; }
+.logo-fondateur img { display: block; max-width: 85%; max-height: 72px; width: auto; height: auto; object-fit: contain; }
+
 /* Frise des collèges : repère posé sur la ligne */
 .frise-repere { position: relative; padding-top: var(--espace-3); }
 .frise-repere::before {
