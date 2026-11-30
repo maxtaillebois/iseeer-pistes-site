@@ -12,6 +12,7 @@ body{margin:0;background:#171e19}
 a{color:#2b5445}a:hover{color:#171e19}
 </style>
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="css/blocs.css">
 <link rel="stylesheet" href="css/maquette.css">
 <meta name="robots" content="noindex, nofollow">
 </head>
@@ -28,6 +29,7 @@ a{color:#2b5445}a:hover{color:#171e19}
       <li><a class="bouton" href="agora.html">L’Agora</a></li>
       <li><a class="bouton" href="tribune.html">La Tribune</a></li>
       <li><a class="bouton" href="gouvernance.html">Gouvernance</a></li>
+      <li><a class="bouton" href="actualites.html">Actualités</a></li>
       <li><a class="bouton" href="contact.html">Contact</a></li>
     </ul>
   </nav>
@@ -36,101 +38,161 @@ a{color:#2b5445}a:hover{color:#171e19}
   </div>
 </header>
 
-<section data-theme="sombre" aria-labelledby="v2b-titre-campus" style="background: var(--fond); color: var(--texte); display: flex; flex-wrap: wrap">
-  <div style="flex: 5 1 480px; max-width: 660px; min-height: 320px; position: relative">
-    <img src="img/etudiantes-ordinateur.jpg" alt="Deux étudiantes travaillent ensemble sur un ordinateur portable" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover">
+<section data-theme="sombre" aria-labelledby="v2b-titre-campus" style="background: var(--vert-sombre); color: var(--texte); display: flex; flex-wrap: wrap">
+  <div style="flex: 5 1 420px; max-width: 620px; min-height: 360px; position: relative">
+    <img src="img/isolation-exterieure-chantier.jpg" alt="Façade d’immeuble en cours d’isolation par l’extérieur" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover">
   </div>
-  <div style="flex: 7 1 640px; min-width: 0; box-sizing: border-box; padding: var(--espace-4); display: flex; flex-direction: column; justify-content: center; gap: var(--espace-3)">
-    <p class="surtitre capitales" style="margin: 0; color: var(--texte-marque)">Le Campus</p>
-    <h1 id="v2b-titre-campus" class="titre-couverture" style="margin: 0; font-size: clamp(40px, 4.45vw, 64px); line-height: 1.1">Former les professionnels dont la rénovation a besoin.</h1>
-    <div style="display: flex; flex-direction: column; gap: var(--espace-3)">
-      <p class="sous-titre" style="margin: 0; max-width: var(--mesure-texte); font-size: 19px; line-height: 28px">Le Campus est l’espace de formation de l’Iseeer. Il prépare des étudiants et des professionnels en poste à des métiers où il faut savoir à la fois concevoir, construire, gérer et financer, tout en réduisant la consommation d’énergie et l’empreinte des bâtiments.</p>
-      <div style="display: flex; flex-wrap: wrap; gap: var(--espace-2)">
-        <a class="ise-btn ise-btn--signal" href="contact.html?objet=formations">Demander des informations</a>
+  <div style="flex: 7 1 640px; min-width: 0; box-sizing: border-box; padding: var(--espace-5) var(--espace-4); display: flex; flex-direction: column; justify-content: center; gap: var(--espace-3)">
+    <div class="cmp-mot"><svg class="ise-rayons" viewBox="79 315 202 105.5" aria-hidden="true"><path d="M187.88,401.88c-.97,4.49-4.77,6.02-7.89,6.16-2.7.12-7.77-.91-8.58-4.65l-16.81-76.86c-1.03-4.73,2.74-8.48,6.74-9.3,17.37-3.55,45.61-3.19,42.91,9.27l-16.36,75.37Z"></path><path d="M276.2,382.67l-55.76,36.1c-3.63,2.35-7.48,2.28-10.82-.24-2.76-2.08-5.17-6.7-2.63-10.69l36.99-58.03c2.77-4.35,7.35-6.12,12.09-3.32,10.31,6.07,18.97,14.95,24.08,25.78,2.06,4.36.03,7.83-3.96,10.41Z"></path><path d="M136.66,418.67l-52.46-35.66c-3.79-2.57-6.71-5.95-4.24-11.06,7.71-15.94,28.81-31.73,33.88-23.57l36.96,59.41c2.26,3.63.24,8.07-2.05,10.17-3.15,2.87-7.78,3.65-12.08.72Z"></path></svg><p class="titre-page" style="margin: 0; font-size: clamp(36px, 3.6vw, 52px); color: var(--texte-marque)">Le Campus</p></div>
+    <h1 id="v2b-titre-campus" class="titre-couverture" style="margin: 0; font-size: clamp(36px, 3.9vw, 56px); line-height: 1.1">Former aux métiers émergents de la transition énergétique et écologique des territoires.</h1>
+    <p class="sous-titre" style="margin: 0; max-width: var(--mesure-texte); font-size: 19px; line-height: 28px">Le Campus Iseeer prépare les étudiants et les professionnels aux métiers de la fabrique de la ville et à la transition écologique des territoires.</p>
+    <ul class="cmp-axes texte" aria-label="Les trois domaines du Campus">
+      <li>Aménagement des territoires, construction et gestion des bâtiments</li>
+      <li>Adaptation et atténuation climatique</li>
+      <li>Performance énergétique et transition écologique</li>
+    </ul>
+    <dl class="cmp-dates">
+      <div><dt class="etiquette capitales" style="color: var(--texte-marque)">1re rentrée des professionnels</dt><dd class="intertitre">à partir de février 2027</dd></div>
+      <div><dt class="etiquette capitales" style="color: var(--texte-marque)">1re rentrée, de la Licence au Master 2</dt><dd class="intertitre">septembre 2027</dd></div>
+    </dl>
+    <a class="ise-btn ise-btn--signal" href="#formations" style="align-self: flex-start">Se former</a>
+  </div>
+</section>
+
+<section id="formations" aria-labelledby="v2b-titre-formations" style="padding: var(--espace-6) 0; scroll-margin-top: 80px">
+  <div style="max-width: 1440px; margin: 0 auto; padding: 0 var(--espace-4); box-sizing: border-box; display: flex; flex-direction: column; gap: var(--espace-5)">
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: var(--espace-3) var(--espace-5)">
+      <h2 id="v2b-titre-formations" class="titre-page" style="margin: 0; font-size: clamp(44px, 5.56vw, 80px)">Nos formations</h2>
+      <p class="texte" style="flex: 1 1 400px; max-width: 600px; margin: 0">Trois cycles suivent la chaîne de la ville et du bâti. Chacun propose des diplômes, des spécialisations et des formations courtes.</p>
+    </div>
+    <ol class="cmp-cycles" aria-label="Les trois cycles">
+        <li class="cmp-cycle" data-cycle="1">
+          <span class="cmp-cycle__num" aria-hidden="true">01</span>
+          <h3 class="intertitre" style="margin: 0">Cycle 1 · Politique &amp; transition durable des territoires</h3>
+          <p class="texte" style="margin: 0">Planifier la transition des territoires face aux enjeux climatiques.</p>
+          <ul class="texte">
+            <li><strong>Diplôme&nbsp;:</strong> Bac+3 à Bac+5 (Licence pro L3, Master 1, Master 2)</li>
+            <li><strong>Spécialisation&nbsp;:</strong> certificats et mastères</li>
+            <li><strong>Formations courtes</strong> de 2 à 3 jours</li>
+          </ul>
+        </li>
+        <li class="cmp-cycle" data-cycle="2">
+          <span class="cmp-cycle__num" aria-hidden="true">02</span>
+          <h3 class="intertitre" style="margin: 0">Cycle 2 · Construction &amp; rénovation durable du bâti</h3>
+          <p class="texte" style="margin: 0">Décarboner et rénover un parc bâti énergivore.</p>
+          <ul class="texte">
+            <li><strong>Diplôme&nbsp;:</strong> Bac+3 à Bac+5 (Licence pro L3, Master 1, Master 2)</li>
+            <li><strong>Spécialisation&nbsp;:</strong> certificats et mastères</li>
+            <li><strong>Formations courtes</strong> de 2 à 3 jours</li>
+          </ul>
+        </li>
+        <li class="cmp-cycle" data-cycle="3">
+          <span class="cmp-cycle__num" aria-hidden="true">03</span>
+          <h3 class="intertitre" style="margin: 0">Cycle 3 · Gestion immobilière solidaire &amp; environnementale</h3>
+          <p class="texte" style="margin: 0">Piloter la performance ESG et énergétique d’un patrimoine.</p>
+          <ul class="texte">
+            <li><strong>Diplôme&nbsp;:</strong> Bac+3 à Bac+5 (Licence pro L3, Master 1, Master 2)</li>
+            <li><strong>Spécialisation&nbsp;:</strong> certificats et mastères</li>
+            <li><strong>Formations courtes</strong> de 2 à 3 jours</li>
+          </ul>
+        </li>
+    </ol>
+  </div>
+</section>
+
+<section id="catalogue" aria-labelledby="v2b-titre-catalogue" style="padding: 0 0 var(--espace-6); scroll-margin-top: 80px">
+  <div style="max-width: 1440px; margin: 0 auto; padding: 0 var(--espace-4); box-sizing: border-box; display: flex; flex-direction: column; gap: var(--espace-4)">
+    <h2 id="v2b-titre-catalogue" class="titre-section" style="margin: 0; padding-top: var(--espace-4); border-top: 2px solid var(--texte)">Le catalogue</h2>
+    <div class="cmp-recherche" role="search" aria-label="Rechercher une formation">
+      <p class="intertitre" style="margin: 0">Trouver une formation</p>
+      <p class="etiquette" style="margin: 0">Par cycle</p>
+      <ul class="cmp-filtres"><li><button type="button" data-cycle="tous" aria-pressed="true">Tous les cycles</button></li><li><button type="button" data-cycle="1" aria-pressed="false">Cycle 1 · Politique &amp; transition durable des territoires</button></li><li><button type="button" data-cycle="2" aria-pressed="false">Cycle 2 · Construction &amp; rénovation durable du bâti</button></li><li><button type="button" data-cycle="3" aria-pressed="false">Cycle 3 · Gestion immobilière solidaire &amp; environnementale</button></li></ul>
+      <p class="etiquette" style="margin: 0">Par niveau</p>
+      <ul class="cmp-filtres"><li><button type="button" data-niveau="tous" aria-pressed="true">Tous les niveaux</button></li><li><button type="button" data-niveau="diplome" aria-pressed="false">Diplômes · Bac+3 à Bac+5</button></li><li><button type="button" data-niveau="specialisation" aria-pressed="false">Spécialisations · Mastères et certificats</button></li><li><button type="button" data-niveau="courte" aria-pressed="false">Formations courtes · 2 à 3 jours</button></li></ul>
+    </div>
+    <div class="cmp-catalogue">
+      <div class="cmp-colonne" data-colonne="diplome">
+        <h3 class="intertitre">Diplômes <span style="font-weight: 400">· Bac+3 à Bac+5</span></h3>
+        <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: var(--espace-2)">
+          <li class="cmp-fiche" data-cycle="1" data-niveau="diplome">
+            <span class="etiquette capitales" style="color: var(--texte-marque)">Cycle 1</span>
+            <span class="intertitre">Politique &amp; transition durable des territoires</span>
+            <span class="fonction">Licence pro (L3), Master 1, Master 2</span>
+          </li>
+          <li class="cmp-fiche" data-cycle="2" data-niveau="diplome">
+            <span class="etiquette capitales" style="color: var(--texte-marque)">Cycle 2</span>
+            <span class="intertitre">Construction &amp; rénovation durable du bâti</span>
+            <span class="fonction">Licence pro (L3), Master 1, Master 2</span>
+          </li>
+          <li class="cmp-fiche" data-cycle="3" data-niveau="diplome">
+            <span class="etiquette capitales" style="color: var(--texte-marque)">Cycle 3</span>
+            <span class="intertitre">Gestion immobilière solidaire &amp; environnementale</span>
+            <span class="fonction">Licence pro (L3), Master 1, Master 2</span>
+          </li>
+        </ul>
+      </div>
+      <div class="cmp-colonne" data-colonne="specialisation">
+        <h3 class="intertitre">Spécialisations <span style="font-weight: 400">· Mastères et certificats</span></h3>
+        <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: var(--espace-2)">
+          <li class="cmp-fiche" data-cycle="1" data-niveau="specialisation">
+            <span class="etiquette capitales" style="color: var(--texte-marque)">Cycle 1</span>
+            <span class="intertitre">Politique &amp; transition durable des territoires</span>
+            <span class="fonction">Pour approfondir un domaine après un premier diplôme ou une expérience</span>
+          </li>
+          <li class="cmp-fiche" data-cycle="2" data-niveau="specialisation">
+            <span class="etiquette capitales" style="color: var(--texte-marque)">Cycle 2</span>
+            <span class="intertitre">Construction &amp; rénovation durable du bâti</span>
+            <span class="fonction">Pour approfondir un domaine après un premier diplôme ou une expérience</span>
+          </li>
+          <li class="cmp-fiche" data-cycle="3" data-niveau="specialisation">
+            <span class="etiquette capitales" style="color: var(--texte-marque)">Cycle 3</span>
+            <span class="intertitre">Gestion immobilière solidaire &amp; environnementale</span>
+            <span class="fonction">Pour approfondir un domaine après un premier diplôme ou une expérience</span>
+          </li>
+        </ul>
+      </div>
+      <div class="cmp-colonne" data-colonne="courte">
+        <h3 class="intertitre">Formations courtes <span style="font-weight: 400">· 2 à 3 jours</span></h3>
+        <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: var(--espace-2)">
+          <li class="cmp-fiche" data-cycle="1" data-niveau="courte">
+            <span class="etiquette capitales" style="color: var(--texte-marque)">Cycle 1</span>
+            <span class="intertitre">Politique &amp; transition durable des territoires</span>
+            <span class="fonction">Pour les professionnels en poste, seuls ou en équipe</span>
+          </li>
+          <li class="cmp-fiche" data-cycle="2" data-niveau="courte">
+            <span class="etiquette capitales" style="color: var(--texte-marque)">Cycle 2</span>
+            <span class="intertitre">Construction &amp; rénovation durable du bâti</span>
+            <span class="fonction">Pour les professionnels en poste, seuls ou en équipe</span>
+          </li>
+          <li class="cmp-fiche" data-cycle="3" data-niveau="courte">
+            <span class="etiquette capitales" style="color: var(--texte-marque)">Cycle 3</span>
+            <span class="intertitre">Gestion immobilière solidaire &amp; environnementale</span>
+            <span class="fonction">Pour les professionnels en poste, seuls ou en équipe</span>
+          </li>
+        </ul>
       </div>
     </div>
+    <p class="fonction" style="margin: 0; color: var(--texte-doux)">Les intitulés détaillés, les durées et les conditions d’admission seront publiés formation par formation dès qu’ils seront arrêtés.</p>
   </div>
 </section>
 
-<section aria-labelledby="v2b-titre-pourquoi" style="display: flex; flex-wrap: wrap; align-items: stretch">
-  <div style="flex: 7 1 640px; min-width: 0; box-sizing: border-box; padding: var(--espace-6) var(--espace-4); display: flex; flex-direction: column; gap: var(--espace-5)">
-    <h2 id="v2b-titre-pourquoi" class="titre-page" style="margin: 0; font-size: clamp(44px, 5.56vw, 80px)">Pourquoi ce campus</h2>
-    <div style="display: flex; flex-direction: column; gap: var(--espace-3); padding-top: var(--espace-3); border-top: 2px solid var(--texte)">
-      <p class="texte" style="margin: 0; max-width: var(--mesure-texte)">Les métiers de la ville ont appris à travailler chacun de leur côté. La rénovation leur demande l’inverse. Or les formations qui croisent l’ingénierie du bâtiment, la performance environnementale et l’adaptation au climat restent rares, du Bac+2 au Bac+5 comme en formation continue. Beaucoup d’ingénieurs environnement viennent aujourd’hui de la sécurité en entreprise, de l’énergie ou de la chimie, et découvrent le bâtiment sur le tas.</p>
-      <p class="texte" style="margin: 0; max-width: var(--mesure-texte)">Le besoin est chiffré : environ 650 000 personnes sont à former à la rénovation d’ici 2030. Le secteur a aussi vu partir, ces dernières années, des compétences qu’il faudra retenir ou faire évoluer. Le Campus s’adresse autant à ceux qui entrent dans le métier qu’à ceux qui y sont déjà.</p>
-    </div>
-    <figure class="ise-citation">
-      <svg class="ise-rayons" viewBox="79 315 202 105.5" aria-hidden="true"><path d="M187.88,401.88c-.97,4.49-4.77,6.02-7.89,6.16-2.7.12-7.77-.91-8.58-4.65l-16.81-76.86c-1.03-4.73,2.74-8.48,6.74-9.3,17.37-3.55,45.61-3.19,42.91,9.27l-16.36,75.37Z"></path><path d="M276.2,382.67l-55.76,36.1c-3.63,2.35-7.48,2.28-10.82-.24-2.76-2.08-5.17-6.7-2.63-10.69l36.99-58.03c2.77-4.35,7.35-6.12,12.09-3.32,10.31,6.07,18.97,14.95,24.08,25.78,2.06,4.36.03,7.83-3.96,10.41Z"></path><path d="M136.66,418.67l-52.46-35.66c-3.79-2.57-6.71-5.95-4.24-11.06,7.71-15.94,28.81-31.73,33.88-23.57l36.96,59.41c2.26,3.63.24,8.07-2.05,10.17-3.15,2.87-7.78,3.65-12.08.72Z"></path></svg>
-      <blockquote class="accroche">«&nbsp;On peut mettre des milliards sur la table&nbsp;: si on n’a pas les compétences, si on n’a pas envie de le faire en équipe, ça ne se fait pas.&nbsp;»</blockquote>
-      <figcaption><span class="nom">David Chouraqui</span><span class="ise-citation__fonction fonction">vice-président de l’Iseeer</span></figcaption>
-    </figure>
-  </div>
-  <div style="flex: 5 1 420px; min-height: 480px; position: relative">
-    <img src="img/professionnelles-casque-plans.jpg" alt="Deux professionnelles en casque de chantier consultent un dossier" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover">
-  </div>
-</section>
-
-<section data-theme="sombre" aria-labelledby="v2b-titre-apprend" style="background: var(--fond); color: var(--texte)">
+<section data-theme="sombre" aria-labelledby="v2b-titre-ambitions" style="background: var(--fond); color: var(--texte)">
   <div style="max-width: 1440px; margin: 0 auto; padding: var(--espace-6) var(--espace-4); box-sizing: border-box; display: flex; flex-direction: column; gap: var(--espace-5)">
-    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: var(--espace-3) var(--espace-5)">
-      <h2 id="v2b-titre-apprend" class="titre-page" style="flex: 1 1 560px; margin: 0; font-size: clamp(44px, 5.56vw, 80px)">Ce qu’on y apprend</h2>
-      <p class="texte" style="flex: 1 1 400px; max-width: 600px; margin: 0">Les cursus mêlent les matières de l’immobilier et celles de l’environnement, à parts égales, avec une part dédiée à l’adaptation au changement climatique&nbsp;: confort d’été, choix des matériaux et des isolants, végétalisation, îlots de chaleur.</p>
+    <h2 id="v2b-titre-ambitions" class="titre-page" style="margin: 0; font-size: clamp(44px, 5.56vw, 80px)">Nos ambitions</h2>
+    <div class="cmp-ambition">
+      <figure class="ise-portrait">
+        <div class="ise-portrait__cadre"><div class="ise-portrait__photo ise-portrait__vide fonction">Photo d’Anissa Bouhalassa à venir</div></div>
+      </figure>
+      <figure class="ise-citation" style="flex: 1 1 520px; min-width: 0; margin: 0">
+        <svg class="ise-rayons" viewBox="79 315 202 105.5" aria-hidden="true"><path d="M187.88,401.88c-.97,4.49-4.77,6.02-7.89,6.16-2.7.12-7.77-.91-8.58-4.65l-16.81-76.86c-1.03-4.73,2.74-8.48,6.74-9.3,17.37-3.55,45.61-3.19,42.91,9.27l-16.36,75.37Z"></path><path d="M276.2,382.67l-55.76,36.1c-3.63,2.35-7.48,2.28-10.82-.24-2.76-2.08-5.17-6.7-2.63-10.69l36.99-58.03c2.77-4.35,7.35-6.12,12.09-3.32,10.31,6.07,18.97,14.95,24.08,25.78,2.06,4.36.03,7.83-3.96,10.41Z"></path><path d="M136.66,418.67l-52.46-35.66c-3.79-2.57-6.71-5.95-4.24-11.06,7.71-15.94,28.81-31.73,33.88-23.57l36.96,59.41c2.26,3.63.24,8.07-2.05,10.17-3.15,2.87-7.78,3.65-12.08.72Z"></path></svg>
+        <blockquote style="margin: 0; display: flex; flex-direction: column; gap: var(--espace-3)">
+          <p class="accroche" style="margin: 0">«&nbsp;Former les talents de la transition de nos territoires.</p>
+          <p class="texte" style="margin: 0; max-width: var(--mesure-texte)">Accessible, exigeant, tourné vers l’emploi&nbsp;: le Campus Iseeer réunit étudiants et professionnels autour d’une même exigence, l’excellence.</p>
+          <p class="texte" style="margin: 0; max-width: var(--mesure-texte)">Nos étudiants acquièrent une expertise technique solide et les codes du monde professionnel. Nos professionnels développent des compétences directement utiles à leur métier et à leurs projets. Et in fine, les entreprises accueillent des talents engagés, prêts à relever avec passion les défis du climat et de la transition des territoires.&nbsp;»</p>
+        </blockquote>
+        <figcaption><span class="nom">Anissa Bouhalassa</span><span class="ise-citation__fonction fonction">directrice générale déléguée du Campus</span></figcaption>
+      </figure>
     </div>
-    <div style="display: flex; flex-direction: column; gap: var(--espace-4)">
-      <p class="intertitre" style="margin: 0; color: var(--texte-marque)">L’enseignement suit la chaîne du bâti, en cycles&nbsp;:</p>
-      <ol aria-label="Les cycles d’enseignement" style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; row-gap: var(--espace-4)">
-        <li class="frise-repere" style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; padding-right: var(--espace-4); border-top: 2px solid var(--texte-marque)"><span class="titre-section" style="display: block; color: var(--texte-marque)">01</span><span class="texte" style="display: block; margin-top: var(--espace-1)">politique de la ville et aménagement des territoires, pour les collectivités, les aménageurs et les élus&#8239;;</span></li>
-        <li class="frise-repere" style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; padding-right: var(--espace-4); border-top: 2px solid var(--texte-marque)"><span class="titre-section" style="display: block; color: var(--texte-marque)">02</span><span class="texte" style="display: block; margin-top: var(--espace-1)">construction et rénovation, pour la maîtrise d’ouvrage, la maîtrise d’œuvre et les entreprises&#8239;;</span></li>
-        <li class="frise-repere" style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; padding-right: var(--espace-4); border-top: 2px solid var(--texte-marque)"><span class="titre-section" style="display: block; color: var(--texte-marque)">03</span><span class="texte" style="display: block; margin-top: var(--espace-1)">un troisième cycle, consacré à la gestion et à l’exploitation des bâtiments.</span></li>
-      </ol>
-    </div>
-  </div>
-</section>
-
-<img src="img/facade-vegetalisee-fenetres.jpg" alt="Façade d’immeuble couverte de végétation" style="display: block; width: 100%; height: 440px; object-fit: cover">
-
-<section aria-labelledby="v2b-titre-public" style="padding: var(--espace-6) 0">
-  <div style="max-width: 1440px; margin: 0 auto; padding: 0 var(--espace-4); box-sizing: border-box; display: flex; flex-direction: column; gap: var(--espace-5)">
-    <h2 id="v2b-titre-public" class="titre-page" style="margin: 0; font-size: clamp(44px, 5.56vw, 80px)">Pour qui</h2>
-    <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: var(--espace-2)">
-      <li class="ise-pilier" style="flex: 1 1 220px; min-width: 0; padding: var(--espace-3)">
-        <svg class="ise-rayons" viewBox="79 315 202 105.5" aria-hidden="true"><path d="M187.88,401.88c-.97,4.49-4.77,6.02-7.89,6.16-2.7.12-7.77-.91-8.58-4.65l-16.81-76.86c-1.03-4.73,2.74-8.48,6.74-9.3,17.37-3.55,45.61-3.19,42.91,9.27l-16.36,75.37Z"></path><path d="M276.2,382.67l-55.76,36.1c-3.63,2.35-7.48,2.28-10.82-.24-2.76-2.08-5.17-6.7-2.63-10.69l36.99-58.03c2.77-4.35,7.35-6.12,12.09-3.32,10.31,6.07,18.97,14.95,24.08,25.78,2.06,4.36.03,7.83-3.96,10.41Z"></path><path d="M136.66,418.67l-52.46-35.66c-3.79-2.57-6.71-5.95-4.24-11.06,7.71-15.94,28.81-31.73,33.88-23.57l36.96,59.41c2.26,3.63.24,8.07-2.05,10.17-3.15,2.87-7.78,3.65-12.08.72Z"></path></svg>
-        <h3 class="ise-pilier__nom titre-section-mobile">Étudiants et alternants</h3>
-        <p class="ise-pilier__texte texte">Des parcours de Bac+2 à Bac+5, en formation initiale, ouverts à l’alternance.</p>
-      </li>
-      <li class="ise-pilier" style="flex: 1 1 220px; min-width: 0; padding: var(--espace-3)">
-        <svg class="ise-rayons" viewBox="79 315 202 105.5" aria-hidden="true"><path d="M187.88,401.88c-.97,4.49-4.77,6.02-7.89,6.16-2.7.12-7.77-.91-8.58-4.65l-16.81-76.86c-1.03-4.73,2.74-8.48,6.74-9.3,17.37-3.55,45.61-3.19,42.91,9.27l-16.36,75.37Z"></path><path d="M276.2,382.67l-55.76,36.1c-3.63,2.35-7.48,2.28-10.82-.24-2.76-2.08-5.17-6.7-2.63-10.69l36.99-58.03c2.77-4.35,7.35-6.12,12.09-3.32,10.31,6.07,18.97,14.95,24.08,25.78,2.06,4.36.03,7.83-3.96,10.41Z"></path><path d="M136.66,418.67l-52.46-35.66c-3.79-2.57-6.71-5.95-4.24-11.06,7.71-15.94,28.81-31.73,33.88-23.57l36.96,59.41c2.26,3.63.24,8.07-2.05,10.17-3.15,2.87-7.78,3.65-12.08.72Z"></path></svg>
-        <h3 class="ise-pilier__nom titre-section-mobile">Professionnels en poste</h3>
-        <p class="ise-pilier__texte texte">Des formations courtes pour élargir son métier ou se spécialiser, seul ou avec son équipe.</p>
-      </li>
-      <li class="ise-pilier" style="flex: 1 1 220px; min-width: 0; padding: var(--espace-3)">
-        <svg class="ise-rayons" viewBox="79 315 202 105.5" aria-hidden="true"><path d="M187.88,401.88c-.97,4.49-4.77,6.02-7.89,6.16-2.7.12-7.77-.91-8.58-4.65l-16.81-76.86c-1.03-4.73,2.74-8.48,6.74-9.3,17.37-3.55,45.61-3.19,42.91,9.27l-16.36,75.37Z"></path><path d="M276.2,382.67l-55.76,36.1c-3.63,2.35-7.48,2.28-10.82-.24-2.76-2.08-5.17-6.7-2.63-10.69l36.99-58.03c2.77-4.35,7.35-6.12,12.09-3.32,10.31,6.07,18.97,14.95,24.08,25.78,2.06,4.36.03,7.83-3.96,10.41Z"></path><path d="M136.66,418.67l-52.46-35.66c-3.79-2.57-6.71-5.95-4.24-11.06,7.71-15.94,28.81-31.73,33.88-23.57l36.96,59.41c2.26,3.63.24,8.07-2.05,10.17-3.15,2.87-7.78,3.65-12.08.72Z"></path></svg>
-        <h3 class="ise-pilier__nom titre-section-mobile">Personnes en reconversion</h3>
-        <p class="ise-pilier__texte texte">Pour celles et ceux qui veulent rejoindre la filière, ou y revenir.</p>
-      </li>
-      <li class="ise-pilier" style="flex: 1 1 220px; min-width: 0; padding: var(--espace-3)">
-        <svg class="ise-rayons" viewBox="79 315 202 105.5" aria-hidden="true"><path d="M187.88,401.88c-.97,4.49-4.77,6.02-7.89,6.16-2.7.12-7.77-.91-8.58-4.65l-16.81-76.86c-1.03-4.73,2.74-8.48,6.74-9.3,17.37-3.55,45.61-3.19,42.91,9.27l-16.36,75.37Z"></path><path d="M276.2,382.67l-55.76,36.1c-3.63,2.35-7.48,2.28-10.82-.24-2.76-2.08-5.17-6.7-2.63-10.69l36.99-58.03c2.77-4.35,7.35-6.12,12.09-3.32,10.31,6.07,18.97,14.95,24.08,25.78,2.06,4.36.03,7.83-3.96,10.41Z"></path><path d="M136.66,418.67l-52.46-35.66c-3.79-2.57-6.71-5.95-4.24-11.06,7.71-15.94,28.81-31.73,33.88-23.57l36.96,59.41c2.26,3.63.24,8.07-2.05,10.17-3.15,2.87-7.78,3.65-12.08.72Z"></path></svg>
-        <h3 class="ise-pilier__nom titre-section-mobile">Collectivités et élus</h3>
-        <p class="ise-pilier__texte texte">Un cycle dédié à l’aménagement et à l’adaptation des territoires.</p>
-      </li>
-      <li class="ise-pilier" style="flex: 1 1 220px; min-width: 0; padding: var(--espace-3)">
-        <svg class="ise-rayons" viewBox="79 315 202 105.5" aria-hidden="true"><path d="M187.88,401.88c-.97,4.49-4.77,6.02-7.89,6.16-2.7.12-7.77-.91-8.58-4.65l-16.81-76.86c-1.03-4.73,2.74-8.48,6.74-9.3,17.37-3.55,45.61-3.19,42.91,9.27l-16.36,75.37Z"></path><path d="M276.2,382.67l-55.76,36.1c-3.63,2.35-7.48,2.28-10.82-.24-2.76-2.08-5.17-6.7-2.63-10.69l36.99-58.03c2.77-4.35,7.35-6.12,12.09-3.32,10.31,6.07,18.97,14.95,24.08,25.78,2.06,4.36.03,7.83-3.96,10.41Z"></path><path d="M136.66,418.67l-52.46-35.66c-3.79-2.57-6.71-5.95-4.24-11.06,7.71-15.94,28.81-31.73,33.88-23.57l36.96,59.41c2.26,3.63.24,8.07-2.05,10.17-3.15,2.87-7.78,3.65-12.08.72Z"></path></svg>
-        <h3 class="ise-pilier__nom titre-section-mobile">Entreprises</h3>
-        <p class="ise-pilier__texte texte">Former ses équipes, accueillir un alternant, construire un parcours sur mesure.</p>
-      </li>
-    </ul>
-  </div>
-</section>
-
-<section id="formations" data-theme="sombre" aria-labelledby="v2b-titre-formations" style="background: var(--fond); color: var(--texte); display: flex; flex-wrap: wrap; align-items: stretch">
-  <div style="flex: 7 1 640px; min-width: 0; box-sizing: border-box; padding: var(--espace-6) var(--espace-4); display: flex; flex-direction: column; justify-content: center; gap: var(--espace-4)">
-    <h2 id="v2b-titre-formations" class="titre-page" style="margin: 0; font-size: clamp(44px, 5.56vw, 80px)">Les formations</h2>
-    <p class="accroche" style="margin: 0; max-width: var(--mesure-texte)">Les intitulés, les niveaux, les durées et les conditions d’admission seront publiés ici dès qu’ils seront arrêtés, avec une fiche par formation.</p>
-    <p class="texte" style="margin: 0; max-width: var(--mesure-texte)">Laissez vos coordonnées pour être prévenu de leur ouverture et des réunions d’information.</p>
-    <a class="ise-btn ise-btn--signal" href="contact.html?objet=formations" style="align-self: flex-start">Être prévenu</a>
-  </div>
-  <div style="flex: 5 1 420px; min-height: 480px; position: relative">
-    <img src="img/atelier-plans.jpg" alt="Un groupe travaille autour de plans posés sur une table" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover">
   </div>
 </section>
 
@@ -139,26 +201,65 @@ a{color:#2b5445}a:hover{color:#171e19}
     <img src="img/reiwa-siege-nexity.jpg" alt="L’immeuble Reiwa, siège de Nexity, à Saint-Ouen-sur-Seine" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover">
   </div>
   <div style="flex: 7 1 640px; min-width: 0; box-sizing: border-box; padding: var(--espace-6) var(--espace-4); display: flex; flex-direction: column; justify-content: center; gap: var(--espace-4)">
-    <h2 id="v2b-titre-saint-ouen" class="titre-page" style="margin: 0; font-size: clamp(44px, 5.56vw, 80px)">Le campus de Saint-Ouen-sur-Seine</h2>
+    <p class="surtitre capitales" style="margin: 0; color: var(--texte-marque)">Le Campus</p>
+    <h2 id="v2b-titre-saint-ouen" class="titre-page" style="margin: 0; font-size: clamp(44px, 5.56vw, 80px)">Notre premier campus, au cœur de l’excellence professionnelle</h2>
     <div style="display: flex; flex-direction: column; gap: var(--espace-2); padding-top: var(--espace-3); border-top: 2px solid var(--texte)">
-      <p class="texte" style="margin: 0; max-width: var(--mesure-texte)">Nexity accueille le premier campus de l’Iseeer dans son siège, l’immeuble Reiwa, 67 rue Arago à Saint-Ouen-sur-Seine&nbsp;: environ 1&nbsp;000&nbsp;m² de salles de cours et d’espaces de travail, en Seine-Saint-Denis. Le bâtiment, dessiné par l’agence Brenac &amp; Gonzalez, compte huit étages de bureaux et de terrasses plantées.</p>
-      <p class="texte" style="margin: 0; max-width: var(--mesure-texte); color: var(--texte-doux)">D’autres campus pourront ouvrir ailleurs en France.</p>
+      <p class="texte" style="margin: 0; max-width: var(--mesure-texte)">Nexity accueille le premier campus de l’Iseeer au sein de son siège social, l’immeuble Reiwa. Situé à Saint-Ouen-sur-Seine, il reflète l’ADN de nos ambitions&nbsp;: l’excellence accessible à tous.</p>
+      <p class="texte" style="margin: 0; max-width: var(--mesure-texte)">Campus hybride de dernière génération, il propose 1&nbsp;000 m² de salles de cours et d’espaces de travail, conçus pour allier excellence académique, innovation numérique et intelligence artificielle.</p>
     </div>
   </div>
 </section>
 
-
-<section data-theme="sombre" aria-labelledby="v2b-titre-contact" style="background: var(--fond); color: var(--texte)">
-  <div style="max-width: 1440px; margin: 0 auto; padding: var(--espace-6) var(--espace-4); box-sizing: border-box; display: flex; flex-direction: column; gap: var(--espace-5)">
-    <h2 id="v2b-titre-contact" class="titre-page" style="margin: 0; min-width: 0; max-width: 100%; overflow-wrap: break-word; font-size: clamp(40px, 4.2vw, 60px)">Contact</h2>
-    <div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: var(--espace-4) var(--espace-5); padding-top: var(--espace-3); border-top: 1px solid var(--accent)">
-      <div style="flex: 1 1 560px; min-width: 0; display: flex; flex-direction: column; gap: var(--espace-2)">
-        <p class="accroche" style="margin: 0; max-width: var(--mesure-texte)">Une question sur nos formations ? Contactez le Campus.</p>
+<section aria-labelledby="v2b-titre-renseigner" style="padding: var(--espace-6) 0; background: var(--fond-teinte)">
+  <div style="max-width: 1440px; margin: 0 auto; padding: 0 var(--espace-4); box-sizing: border-box; display: flex; flex-wrap: wrap; gap: var(--espace-5)">
+    <div style="flex: 4 1 360px; min-width: 0; display: flex; flex-direction: column; gap: var(--espace-3)">
+      <h2 id="v2b-titre-renseigner" class="titre-page" style="margin: 0; font-size: clamp(44px, 5.56vw, 80px)">Se renseigner</h2>
+      <p class="texte" style="margin: 0">Une question sur une formation, sur l’admission ou sur l’alternance&#8239;? Laissez-nous un message&nbsp;: l’équipe du Campus vous répond.</p>
+      <div style="display: flex; flex-wrap: wrap; gap: var(--espace-2)">
+        <a class="ise-btn ise-btn--action" href="#catalogue">Notre catalogue</a>
+        <a class="ise-btn ise-btn--contour" href="#formulaire-campus">Renseignement</a>
       </div>
-      <a class="ise-btn ise-btn--signal" href="contact.html?objet=formations">Écrire au Campus</a>
     </div>
+    <form id="formulaire-campus" class="piste-formulaire" action="#" style="flex: 7 1 560px; min-width: 0; scroll-margin-top: 80px; padding-top: var(--espace-3); border-top: 2px solid var(--texte)">
+        <div class="champ-bloc piste-pleine">
+          <label class="nom" for="c-nom">Nom et prénom</label>
+          <input class="ise-champ" id="c-nom" type="text" autocomplete="name" required>
+        </div>
+        <div class="champ-bloc">
+          <label class="nom" for="c-email">Adresse e-mail</label>
+          <input class="ise-champ" id="c-email" type="email" autocomplete="email" required>
+        </div>
+        <div class="champ-bloc">
+          <label class="nom" for="c-tel">Téléphone (facultatif)</label>
+          <input class="ise-champ" id="c-tel" type="tel" autocomplete="tel">
+        </div>
+        <div class="champ-bloc">
+          <label class="nom" for="c-profil">Vous êtes</label>
+          <select class="ise-champ" id="c-profil" required><option>Étudiant ou futur étudiant</option><option>Professionnel en poste</option><option>En reconversion</option><option>Entreprise</option><option>Collectivité</option></select>
+        </div>
+        <div class="champ-bloc">
+          <label class="nom" for="c-cycle">Le cycle qui vous intéresse</label>
+          <select class="ise-champ" id="c-cycle"><option>Cycle 1 · Politique &amp; transition durable des territoires</option><option>Cycle 2 · Construction &amp; rénovation durable du bâti</option><option>Cycle 3 · Gestion immobilière solidaire &amp; environnementale</option><option>Je ne sais pas encore</option></select>
+        </div>
+        <div class="champ-bloc piste-pleine">
+          <label class="nom" for="c-niveau">Le type de formation</label>
+          <select class="ise-champ" id="c-niveau"><option>Diplôme, Bac+3 à Bac+5</option><option>Spécialisation, mastère ou certificat</option><option>Formation courte, 2 à 3 jours</option><option>Je ne sais pas encore</option></select>
+        </div>
+        <div class="champ-bloc piste-pleine">
+          <label class="nom" for="c-message">Votre message</label>
+          <textarea class="ise-champ" id="c-message" rows="5"></textarea>
+        </div>
+        <div class="piste-consentement piste-pleine">
+          <input id="c-consentement" type="checkbox" required>
+          <label class="fonction" for="c-consentement" style="font-style: normal">J’accepte que l’Iseeer utilise ces informations pour répondre à ma demande. Elles ne sont pas cédées et sont conservées trois ans au plus. En savoir plus&nbsp;: <a class="ise-lien" href="confidentialite.html">politique de confidentialité</a>.</label>
+        </div>
+        <div class="piste-pleine"><button class="ise-btn ise-btn--action" type="submit">Envoyer ma demande</button></div>
+        <p id="c-envoye" class="piste-envoye accroche piste-pleine" role="status" hidden>Merci, votre demande est bien arrivée. L’équipe du Campus vous répond sous cinq jours ouvrés.</p>
+    </form>
   </div>
+</section>
 
+<section data-theme="sombre" aria-label="Pied de page" style="background: var(--fond); color: var(--texte)">
   <footer style="border-top: 1px solid var(--filet)">
     <div style="max-width: 1440px; margin: 0 auto; padding: var(--espace-5) var(--espace-4) var(--espace-4); box-sizing: border-box; display: flex; flex-direction: column; gap: var(--espace-5)">
       <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--espace-5)">
@@ -186,5 +287,34 @@ a{color:#2b5445}a:hover{color:#171e19}
 </section>
 
 </div>
+<script>
+/* Catalogue : filtres par cycle et par niveau. Formulaire : simule l'envoi. Sans JavaScript, tout reste visible. */
+(function () {
+  var etat = { cycle: 'tous', niveau: 'tous' };
+  function appliquer() {
+    document.querySelectorAll('.cmp-fiche').forEach(function (f) {
+      f.hidden = !((etat.cycle === 'tous' || f.dataset.cycle === etat.cycle) && (etat.niveau === 'tous' || f.dataset.niveau === etat.niveau));
+    });
+    document.querySelectorAll('.cmp-colonne').forEach(function (c) {
+      c.hidden = etat.niveau !== 'tous' && c.dataset.colonne !== etat.niveau;
+    });
+  }
+  ['cycle', 'niveau'].forEach(function (g) {
+    document.querySelectorAll('button[data-' + g + ']').forEach(function (b) {
+      b.addEventListener('click', function () {
+        etat[g] = b.getAttribute('data-' + g);
+        document.querySelectorAll('button[data-' + g + ']').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+        appliquer();
+      });
+    });
+  });
+  var form = document.getElementById('formulaire-campus');
+  if (form) form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    document.getElementById('c-envoye').hidden = false;
+    form.querySelector('button[type="submit"]').disabled = true;
+  });
+})();
+</script>
 </body>
 </html>

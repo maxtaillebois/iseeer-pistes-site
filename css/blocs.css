@@ -1,0 +1,62 @@
+/* Iseeer, piste B : blocs ajoutés le 30 novembre 2026 (page Campus refaite d'après le Word d'Anissa Bouhalassa, page Actualités).
+   Complète composants.css, iseeer-site.css et piste.css sans les modifier. */
+
+/* ---------- Page Campus ---------- */
+.cmp-mot { display: flex; flex-direction: column; align-items: flex-start; gap: var(--espace-1); }
+.cmp-mot .ise-rayons { width: 64px; }
+.cmp-axes { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: var(--espace-1); }
+.cmp-axes li { display: flex; gap: 12px; align-items: baseline; }
+.cmp-axes li::before { content: ""; flex: 0 0 10px; height: 10px; background: var(--signal); transform: translateY(-2px); }
+.cmp-dates { margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--espace-2); }
+.cmp-dates div { padding-top: var(--espace-2); border-top: 2px solid var(--accent); }
+.cmp-dates dt { margin: 0 0 4px; }
+.cmp-dates dd { margin: 0; }
+
+.cmp-recherche { display: flex; flex-direction: column; gap: var(--espace-2); padding: var(--espace-3); background: var(--fond-teinte); }
+.cmp-filtres { display: flex; flex-wrap: wrap; gap: var(--espace-1); margin: 0; padding: 0; list-style: none; }
+.cmp-filtres button { min-height: 40px; padding: 0 16px; border: 1.5px solid var(--bordure); border-radius: 999px; background: transparent; color: var(--texte); font: 600 15px/1 var(--font-sans); cursor: pointer; }
+.cmp-filtres button[aria-pressed="true"] { background: var(--texte); border-color: var(--texte); color: var(--fond); }
+.cmp-filtres button:focus-visible { outline: 3px solid var(--signal); outline-offset: 2px; }
+
+.cmp-cycles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--espace-3); margin: 0; padding: 0; list-style: none; }
+.cmp-cycle { display: flex; flex-direction: column; gap: var(--espace-2); padding: var(--espace-3); background: var(--fond-releve); border-top: 4px solid var(--texte-marque); }
+.cmp-cycle__num { font-family: var(--font-display, Anton, sans-serif); font-size: 40px; line-height: 1; color: var(--texte-marque); }
+.cmp-cycle ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; }
+.cmp-cycle li { padding: 12px 0; border-top: 1px solid var(--filet); }
+.cmp-cycle li strong { display: block; }
+
+.cmp-catalogue { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--espace-4) var(--espace-3); }
+.cmp-colonne { display: flex; flex-direction: column; gap: var(--espace-2); min-width: 0; }
+.cmp-colonne > h3 { margin: 0; padding-bottom: var(--espace-1); border-bottom: 2px solid var(--texte); }
+.cmp-fiche { display: flex; flex-direction: column; gap: 6px; padding: var(--espace-2) var(--espace-3); background: var(--fond-teinte); }
+.cmp-fiche[hidden] { display: none; }
+.cmp-aucun { margin: 0; }
+
+.cmp-ambition { display: flex; flex-wrap: wrap; gap: var(--espace-5); align-items: center; }
+.cmp-ambition .ise-portrait { flex: 0 1 340px; min-width: 240px; }
+
+/* ---------- Page Actualités ---------- */
+.act-filtres { display: flex; flex-wrap: wrap; gap: var(--espace-1); margin: 0; padding: 0; list-style: none; }
+.act-filtres button { min-height: 40px; padding: 0 16px; border: 1.5px solid var(--bordure); border-radius: 999px; background: transparent; color: var(--texte); font: 600 15px/1 var(--font-sans); cursor: pointer; }
+.act-filtres button[aria-pressed="true"] { background: var(--texte); border-color: var(--texte); color: var(--fond); }
+.act-fil { columns: 3 340px; column-gap: var(--espace-3); margin: 0; padding: 0; list-style: none; }
+.act-post { break-inside: avoid; margin: 0 0 var(--espace-3); background: var(--fond-releve); border: 1px solid var(--filet); display: flex; flex-direction: column; }
+.act-post[hidden] { display: none; }
+.act-post__tete { display: flex; align-items: center; gap: 12px; padding: var(--espace-2) var(--espace-2) 0; }
+.act-post__avatar { flex: 0 0 48px; height: 48px; display: grid; place-items: center; background: var(--encre, #171e19); }
+.act-post__avatar img { width: 38px; height: auto; }
+.act-post__auteur { display: flex; flex-direction: column; min-width: 0; }
+.act-post__auteur .nom { font-size: 16px; line-height: 20px; }
+.act-post__corps { padding: var(--espace-2); display: flex; flex-direction: column; gap: 10px; }
+.act-post__corps p { margin: 0; }
+.act-post__tags { color: var(--texte-marque); }
+.act-post__image { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.act-post__pied { display: flex; justify-content: space-between; align-items: center; gap: var(--espace-2); padding: 12px var(--espace-2); border-top: 1px solid var(--filet); }
+.act-post__theme { display: inline-block; align-self: flex-start; padding: 4px 10px; background: var(--fond-teinte); }
+
+@media (max-width: 1100px) {
+  .cmp-cycles, .cmp-catalogue { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 640px) {
+  .cmp-dates { grid-template-columns: minmax(0, 1fr); }
+}
